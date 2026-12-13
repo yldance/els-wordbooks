@@ -1,6 +1,6 @@
-# ELS Wordbooks — English Listening Studio 开源词库广场
+# RunEar Wordbooks — RunEar（润耳）开源词库广场
 
-本仓库为 [English Listening Studio (ELS)](https://github.com/yldance/english-listening-studio) 提供轻量、可扩展的在线开源词库索引（`catalog.json`）与标准化词书 JSON（`packs/*.json`）。
+本仓库为 [RunEar（润耳）](https://github.com/yldance/runear)（*Listen quietly, run smoothly.*）提供轻量、可扩展的在线开源词库索引（`catalog.json`）与标准化词书 JSON（`packs/*.json`）。
 
 * 主程序安装包保持极简轻量，用户在 App 内「词库广场」点击即可一键下载词书到本地 SQLite 离线磨耳朵。
 * 欢迎社区通过 PR 贡献更多高质量词库（美剧/播客/专业领域/考试专项等）！
