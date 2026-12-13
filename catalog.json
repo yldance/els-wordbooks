@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13T08:10:27.946Z",
+  "repo": "yldance/els-wordbooks",
+  "categories": [
+    {
+      "id": "exam",
+      "label": "考试进阶"
+    },
+    {
+      "id": "workplace",
+      "label": "职场与技术"
+    },
+    {
+      "id": "daily",
+      "label": "日常与口语"
+    }
+  ],
+  "packs": [
+    {
+      "id": "ielts-core",
+      "name": "雅思核心词汇（IELTS）",
+      "description": "覆盖雅思听力与阅读高频核心词，含美英音标、中英释义与双语真实例句。",
+      "category": "exam",
+      "level": "B2–C1",
+      "version": "1.0.0",
+      "tags": [
+        "雅思",
+        "听力核心",
+        "双语例句"
+      ],
+      "source": "kajweb/dict (open-source)",
+      "wordCount": 3575,
+      "exampleCoverage": 96,
+      "hasExamples": true,
+      "hasPhonetics": true,
+      "file": "packs/ielts-core.json",
+      "sizeBytes": 1293403,
+      "previewWords": [
+        "cancel",
+        "explosive",
+        "prepare",
+        "crusade",
+        "hamlet",
+        "surgeon"
+      ]
+    },
+    {
+      "id": "cet4-core",
+      "name": "大学英语四级核心词（CET-4）",
+      "description": "四级高频核心词汇精编，带标准美英音标、英英解释及双语例句。",
+      "category": "exam",
+      "level": "B1–B2",
+      "version": "1.0.0",
+      "tags": [
+        "四级",
+        "基础进阶",
+        "双语例句"
+      ],
+      "source": "kajweb/dict (open-source)",
+      "wordCount": 2607,
+      "exampleCoverage": 99,
+      "hasExamples": true,
+      "hasPhonetics": true,
+      "file": "packs/cet4-core.json",
+      "sizeBytes": 945800,
+      "previewWords": [
+        "cancel",
+        "explosive",
+        "numerous",
+        "govern",
+        "analyse",
+        "discourage"
+      ]
+    },
+    {
+      "id": "cet6-core",
+      "name": "大学英语六级核心词（CET-6）",
+      "description": "六级高频核心词与听力常考词，配套双语场景例句与音标。",
+      "category": "exam",
+      "level": "B2",
+      "version": "1.0.0",
+      "tags": [
+        "六级",
+        "高频词",
+        "双语例句"
+      ],
+      "source": "kajweb/dict (open-source)",
+      "wordCount": 2345,
+      "exampleCoverage": 99,
+      "hasExamples": true,
+      "hasPhonetics": true,
+      "file": "packs/cet6-core.json",
+      "sizeBytes": 872804,
+      "previewWords": [
+        "cancel",
+        "numerous",
+        "surgeon",
+        "analyse",
+        "abrupt",
+        "spacious"
+      ]
+    },
+    {
+      "id": "kaoyan-core",
+      "name": "考研英语核心词汇",
+      "description": "考研大纲高频核心词，覆盖真题高频释义与完整双语例句。",
+      "category": "exam",
+      "level": "B2–C1",
+      "version": "1.0.0",
+      "tags": [
+        "考研",
+        "高频词",
+        "双语例句"
+      ],
+      "source": "kajweb/dict (open-source)",
+      "wordCount": 3728,
+      "exampleCoverage": 98,
+      "hasExamples": true,
+      "hasPhonetics": true,
+      "file": "packs/kaoyan-core.json",
+      "sizeBytes": 1335533,
+      "previewWords": [
+        "cancel",
+        "explosive",
+        "surgeon",
+        "abrupt",
+        "discourage",
+        "salary"
+      ]
+    },
+    {
+      "id": "toefl-core",
+      "name": "托福核心词汇（TOEFL）",
+      "description": "托福听力讲座与学术阅读核心词，含英英释义与双语例句。",
+      "category": "exam",
+      "level": "C1",
+      "version": "1.0.0",
+      "tags": [
+        "托福",
+        "学术听力",
+        "双语例句"
+      ],
+      "source": "kajweb/dict (open-source)",
+      "wordCount": 4264,
+      "exampleCoverage": 97,
+      "hasExamples": true,
+      "hasPhonetics": true,
+      "file": "packs/toefl-core.json",
+      "sizeBytes": 1556621,
+      "previewWords": [
+        "cancel",
+        "recline",
+        "explosive",
+        "prepare",
+        "crusade",
+        "supplant"
+      ]
+    },
+    {
+      "id": "bec-workplace",
+      "name": "商务职场核心词汇（BEC）",
+      "description": "外企会议、跨国协作、商务邮件与职场沟通高频词汇及商务例句。",
+      "category": "workplace",
+      "level": "B2–C1",
+      "version": "1.0.0",
+      "tags": [
+        "职场",
+        "商务会议",
+        "双语例句"
+      ],
+      "source": "kajweb/dict (open-source)",
+      "wordCount": 2825,
+      "exampleCoverage": 95,
+      "hasExamples": true,
+      "hasPhonetics": true,
+      "file": "packs/bec-workplace.json",
+      "sizeBytes": 1064147,
+      "previewWords": [
+        "cancel",
+        "prepare",
+        "half",
+        "spacious",
+        "analyse",
+        "costing"
+      ]
+    },
+    {
+      "id": "it-tech-english",
+      "name": "互联网与软件工程高频词",
+      "description": "程序员、产品与技术团队日常阅读文档、开会、看技术播客必备高频词。",
+      "category": "workplace",
+      "level": "B1–B2",
+      "version": "1.0.0",
+      "tags": [
+        "程序员",
+        "技术英语",
+        "互联网"
+      ],
+      "source": "qwerty-learner + kajweb enrichment",
+      "wordCount": 1665,
+      "exampleCoverage": 68,
+      "hasExamples": true,
+      "hasPhonetics": true,
+      "file": "packs/it-tech-english.json",
+      "sizeBytes": 463562,
+      "previewWords": [
+        "file",
+        "command",
+        "use",
+        "program",
+        "line",
+        "if"
+      ]
+    },
+    {
+      "id": "oxford-3000-daily",
+      "name": "牛津 3000 日常与美剧高频词",
+      "description": "覆盖日常对话、美剧与播客 85%+ 的最核心 3000 词，已补充场景例句与音标。",
+      "category": "daily",
+      "level": "A2–B2",
+      "version": "1.0.0",
+      "tags": [
+        "日常口语",
+        "美剧基础",
+        "牛津3000"
+      ],
+      "source": "qwerty-learner + Essential 4000 / kajweb enrichment",
+      "wordCount": 1339,
+      "exampleCoverage": 77,
+      "hasExamples": true,
+      "hasPhonetics": true,
+      "file": "packs/oxford-3000-daily.json",
+      "sizeBytes": 408534,
+      "previewWords": [
+        "aged",
+        "anyway",
+        "attend",
+        "abandon",
+        "agency",
+        "anywhere"
+      ]
+    }
+  ]
+}
